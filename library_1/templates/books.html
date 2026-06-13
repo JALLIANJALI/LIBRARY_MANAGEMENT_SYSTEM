@@ -1,0 +1,98 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/books.css' %}">
+
+<section class="books-page">
+    <div class="books-header">
+        <h2>Books</h2>
+        <p>Browse available books, borrow what you need, and return books you have finished.</p>
+    </div>
+
+    <div class="books-quick-links">
+        <a href="#available-books">Available Books</a>
+        <a href="#borrow-books">Borrow Books</a>
+        <a href="#return-books">Return Borrowed Books</a>
+    </div>
+
+    <div class="books-section" id="available-books">
+        <div class="section-heading">
+            <h3>Available Books</h3>
+            <p>Choose a book from the library collection and borrow it.</p>
+        </div>
+
+        <div class="book-list">
+            {% for book in available_books %}
+            <article class="book-card">
+                <div class="book-cover">
+                    <img src="{% static book.image %}" alt="{{ book.title }} cover" loading="lazy">
+                </div>
+                <div class="book-info">
+                    <span class="book-badge available">Available</span>
+                    <h4>{{ book.title }}</h4>
+                    <p class="book-author">Author: {{ book.author }}</p>
+                    <p class="book-price">Price: {{ book.price }}</p>
+                    <div class="book-actions">
+                        <button class="primary-btn" type="button">Borrow Book</button>
+                    </div>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="books-section" id="borrow-books">
+        <div class="section-heading">
+            <h3>Borrow Books</h3>
+            <p>Books currently borrowed from the library.</p>
+        </div>
+
+        <div class="book-list">
+            {% for book in borrowed_books %}
+            <article class="book-card">
+                <div class="book-cover">
+                    <img src="{% static book.image %}" alt="{{ book.title }} cover" loading="lazy">
+                </div>
+                <div class="book-info">
+                    <span class="book-badge borrowed">Borrowed</span>
+                    <h4>{{ book.title }}</h4>
+                    <p class="book-author">Author: {{ book.author }}</p>
+                    <p class="book-price">Borrowed fee: {{ book.price }}</p>
+                    <div class="book-actions">
+                        <button class="secondary-btn" type="button">View Details</button>
+                    </div>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="books-section" id="return-books">
+        <div class="section-heading">
+            <h3>Return Borrowed Books</h3>
+            <p>Return a book after you finish reading it.</p>
+        </div>
+
+        <div class="book-list">
+            {% for book in returned_books %}
+            <article class="book-card">
+                <div class="book-cover">
+                    <img src="{% static book.image %}" alt="{{ book.title }} cover" loading="lazy">
+                </div>
+                <div class="book-info">
+                    <span class="book-badge returned">Returned</span>
+                    <h4>{{ book.title }}</h4>
+                    <p class="book-author">Author: {{ book.author }}</p>
+                    <p class="book-price">Return status: Completed</p>
+                    <div class="book-actions">
+                        <button class="primary-btn" type="button">Return Book</button>
+                    </div>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+{% endblock %}

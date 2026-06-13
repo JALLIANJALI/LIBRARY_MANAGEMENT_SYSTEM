@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/register.css' %}">
+
+<h2 style="text-align: center;" paddingtop="20px">Register</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" placeholder="Username" name="username" required>
+    <input type="email" placeholder="Email" name="email" required>
+    <input type="password" placeholder="Password" name="password" required>
+    <button type="submit">Register</button>
+</form>
+
+{% endblock %}        

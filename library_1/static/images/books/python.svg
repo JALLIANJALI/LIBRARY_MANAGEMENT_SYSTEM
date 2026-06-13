@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-label="Python Basics cover">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" rx="36" fill="url(#g)"/>
+  <circle cx="470" cy="150" r="120" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="120" cy="760" r="170" fill="rgba(255,255,255,0.10)"/>
+  <text x="60" y="150" fill="#dbeafe" font-size="44" font-family="Arial, Helvetica, sans-serif" letter-spacing="6">PROGRAMMING</text>
+  <text x="60" y="445" fill="#ffffff" font-size="74" font-family="Arial, Helvetica, sans-serif" font-weight="700">Python</text>
+  <text x="60" y="520" fill="#e0f2fe" font-size="32" font-family="Arial, Helvetica, sans-serif">Basics</text>
+  <text x="60" y="790" fill="#bfdbfe" font-size="28" font-family="Arial, Helvetica, sans-serif">Learn the foundations</text>
+  <text x="60" y="835" fill="#bfdbfe" font-size="28" font-family="Arial, Helvetica, sans-serif">of Python step by step</text>
+</svg>

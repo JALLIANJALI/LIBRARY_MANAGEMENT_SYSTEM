@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-label="JavaScript Mastery cover">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ca8a04"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" rx="36" fill="url(#g)"/>
+  <circle cx="460" cy="160" r="120" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="120" cy="760" r="170" fill="rgba(255,255,255,0.10)"/>
+  <text x="60" y="150" fill="#fef3c7" font-size="44" font-family="Arial, Helvetica, sans-serif" letter-spacing="6">FRONT END</text>
+  <text x="60" y="445" fill="#ffffff" font-size="64" font-family="Arial, Helvetica, sans-serif" font-weight="700">JavaScript</text>
+  <text x="60" y="515" fill="#fffbeb" font-size="32" font-family="Arial, Helvetica, sans-serif">Mastery</text>
+  <text x="60" y="790" fill="#fde68a" font-size="28" font-family="Arial, Helvetica, sans-serif">Power interactive web apps</text>
+  <text x="60" y="835" fill="#fde68a" font-size="28" font-family="Arial, Helvetica, sans-serif">with modern code</text>
+</svg>
